@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Art Alexis</title>
+<meta name="description" content="Meet Alexis Rodriguez, maker of handmade sea glass art and pet portraits.">
+<meta property="og:title" content="About · Art Alexis">
+<meta property="og:description" content="Meet Alexis Rodriguez, maker of handmade sea glass art and pet portraits.">
+<meta property="og:image" content="https://artalexis.com/images/logo-square.jpg">
+<link rel="icon" href="images/favicon.png">
+<link rel="preload" href="fonts/Cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="preview-bar" id="previewBar" hidden>Preview · sample photos &amp; placeholder text — Alexis will replace these</div>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Art Alexis home"><img src="images/mark.jpg" alt="" width="52" height="24"><span>Art Alexis</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html">Home</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="shop.html">Art for Sale</a>
+    <a href="custom.html">Custom Art Request</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <p class="eyebrow">About</p>
+    <h1>Hi, I'm Alexis</h1>
+    <p class="sub ph">Handmade sea glass art and pet portraits, made with love for the ocean (and for dogs).</p>
+  </div>
+  <div class="branch" aria-hidden="true"></div>
+</section>
+<section class="section about">
+  <div class="wrap two">
+    <div class="about-img"><img src="assets/deco-closeup.jpg" alt="Tumbled frosted sea glass in teal and seafoam" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">My story</p>
+      <h2>Little pieces of the sea</h2>
+      <!-- EDIT: replace the paragraphs below with Alexis's story -->
+      <p class="ph">Hi, I'm Alexis! I turn tumbled sea glass and real driftwood into little scenes you can hang on your wall — birds on a branch, hearts, sailboats, and whatever the beach inspires.</p>
+      <p class="ph">Every piece is handmade and one of a kind, framed in a clean white shadow box so the glass can glow.</p>
+      <p class="ph">When I'm not by the water, I'm drawing pets. Dogs are my favorite (and so is anything teal).</p>
+      <p class="sig">— Alexis</p>
+    </div>
+  </div>
+</section>
+
+<section class="section tint how">
+  <div class="wrap">
+    <p class="eyebrow">How it's made</p>
+    <h2>From the shore to your wall</h2>
+    <div class="trio">
+      <div class="card pad"><span class="pebble"></span><h3>Collected</h3><p class="ph">Sea glass and driftwood gathered by hand along the shore. (placeholder)</p></div>
+      <div class="card pad"><span class="pebble p2"></span><h3>Arranged</h3><p class="ph">Each piece is designed by eye and set one glass at a time. (placeholder)</p></div>
+      <div class="card pad"><span class="pebble p3"></span><h3>Framed</h3><p class="ph">Sealed in a white shadow box, ready to hang. (placeholder)</p></div>
+    </div>
+    <p class="center more"><a class="btn" href="shop.html">Shop the art</a> <a class="btn ghost" href="custom.html">Custom request</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img class="foot-branch" src="images/branch.jpg" alt="" aria-hidden="true">
+  <nav class="foot-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="shop.html">Art for Sale</a><a href="custom.html">Custom Art Request</a><a href="contact.html">Contact</a></nav>
+  <p>© <span id="yr"></span> Art Alexis · sea glass &amp; pet art</p>
+  <p class="fine">artalexis.com</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><button aria-label="Close" id="lbClose">×</button><img alt=""></div>
+
+<script src="site-config.js"></script>
+<script src="products.js"></script>
+<script src="gallery.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

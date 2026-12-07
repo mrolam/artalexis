@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art Alexis · sea glass & pet art</title>
+<meta name="description" content="Handmade sea glass art on driftwood and custom pencil & watercolor pet portraits by Alexis Rodriguez.">
+<meta property="og:title" content="Art Alexis · sea glass & pet art">
+<meta property="og:description" content="Handmade sea glass art on driftwood and custom pencil & watercolor pet portraits by Alexis Rodriguez.">
+<meta property="og:image" content="https://artalexis.com/images/logo-square.jpg">
+<link rel="icon" href="images/favicon.png">
+<link rel="preload" href="fonts/Cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="preview-bar" id="previewBar" hidden>Preview · sample photos &amp; placeholder text — Alexis will replace these</div>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Art Alexis home"><img src="images/mark.jpg" alt="" width="52" height="24"><span>Art Alexis</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="shop.html">Art for Sale</a>
+    <a href="custom.html">Custom Art Request</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-glass" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <img class="logo" src="images/logo.jpg" alt="Art Alexis — sea glass &amp; pet art. Two sea glass birds on a driftwood branch.">
+    <p class="lede">Handmade sea glass art &amp; pet portraits, made with love by the ocean.</p>
+    <div class="cta">
+      <a class="btn" href="shop.html">Shop the art</a>
+      <a class="btn ghost" href="custom.html">Request custom art</a>
+    </div>
+  </div>
+</section>
+
+<section class="section tint intro">
+  <div class="wrap two">
+    <div class="about-img"><img src="assets/deco-closeup.jpg" alt="Tumbled frosted sea glass in teal and seafoam" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">Welcome</p>
+      <h2>Little pieces of the sea</h2>
+      <!-- EDIT: short intro; the full story lives on about.html -->
+      <p class="ph">Every piece is made by hand from tumbled sea glass and real driftwood, framed in a clean white shadow box so the glass can glow. I also draw pets, because dogs are the best.</p>
+      <p><a class="btn ghost" href="about.html">Meet Alexis</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section featured">
+  <div class="wrap">
+    <p class="eyebrow">Art for sale</p>
+    <h2>Fresh from the studio</h2>
+    <div class="grid" id="featuredProducts"></div>
+    <p class="center more"><a class="btn" href="shop.html">See all art for sale</a></p>
+  </div>
+</section>
+
+<section class="section tint custom-cta">
+  <div class="wrap two rev">
+    <div class="pet-imgs">
+      <img src="assets/gal-dog.jpg" alt="Pencil and teal watercolor portrait of a fluffy white dog" loading="lazy">
+      <img src="assets/prod-pet.jpg" alt="Framed golden retriever portrait" loading="lazy">
+    </div>
+    <div>
+      <p class="eyebrow">Custom art</p>
+      <h2>Your best friend, drawn by hand</h2>
+      <p class="ph">Send photos of your pup (or cat, or bunny!) and I'll draw them in pencil with a soft teal watercolor wash. I also make custom sea glass pieces.</p>
+      <p><a class="btn" href="custom.html">Start a custom request</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery">
+  <div class="wrap">
+    <p class="eyebrow">Gallery</p>
+    <h2>A peek at the studio</h2>
+    <p class="sub ph">Sample images for now — Alexis's real photos will go here.</p>
+    <div class="masonry" id="galleryGrid"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img class="foot-branch" src="images/branch.jpg" alt="" aria-hidden="true">
+  <nav class="foot-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="shop.html">Art for Sale</a><a href="custom.html">Custom Art Request</a><a href="contact.html">Contact</a></nav>
+  <p>© <span id="yr"></span> Art Alexis · sea glass &amp; pet art</p>
+  <p class="fine">artalexis.com</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><button aria-label="Close" id="lbClose">×</button><img alt=""></div>
+
+<script src="site-config.js"></script>
+<script src="products.js"></script>
+<script src="gallery.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

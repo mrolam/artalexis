@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Art for Sale · Art Alexis</title>
+<meta name="description" content="Shop handmade sea glass shadow boxes and pet portrait prints by Art Alexis.">
+<meta property="og:title" content="Art for Sale · Art Alexis">
+<meta property="og:description" content="Shop handmade sea glass shadow boxes and pet portrait prints by Art Alexis.">
+<meta property="og:image" content="https://artalexis.com/images/logo-square.jpg">
+<link rel="icon" href="images/favicon.png">
+<link rel="preload" href="fonts/Cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="preview-bar" id="previewBar" hidden>Preview · sample photos &amp; placeholder text — Alexis will replace these</div>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Art Alexis home"><img src="images/mark.jpg" alt="" width="52" height="24"><span>Art Alexis</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="shop.html" aria-current="page">Art for Sale</a>
+    <a href="custom.html">Custom Art Request</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <p class="eyebrow">Art for Sale</p>
+    <h1>Sea glass art</h1>
+    <p class="sub ph">Every piece is one of a kind. Once it's gone, it's gone — each one ships framed and ready to hang.</p>
+  </div>
+  <div class="branch" aria-hidden="true"></div>
+</section>
+<section class="section shop tint">
+  <div class="wrap">
+    <div class="grid" id="products"><noscript>Please enable JavaScript to see the shop.</noscript></div>
+    <p class="fine ph center">Shipping &amp; returns: (placeholder) Ships within 5–7 days · free local pickup · ask about gift wrapping.</p>
+    <div class="card pad shop-note center">
+      <h3>Don't see what you're looking for?</h3>
+      <p>I take custom orders — pet portraits and sea glass pieces made just for you.</p>
+      <a class="btn" href="custom.html">Request custom art</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img class="foot-branch" src="images/branch.jpg" alt="" aria-hidden="true">
+  <nav class="foot-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="shop.html">Art for Sale</a><a href="custom.html">Custom Art Request</a><a href="contact.html">Contact</a></nav>
+  <p>© <span id="yr"></span> Art Alexis · sea glass &amp; pet art</p>
+  <p class="fine">artalexis.com</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><button aria-label="Close" id="lbClose">×</button><img alt=""></div>
+
+<script src="site-config.js"></script>
+<script src="products.js"></script>
+<script src="gallery.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

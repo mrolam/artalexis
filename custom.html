@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Art Request · Art Alexis</title>
+<meta name="description" content="Request a custom pet portrait or sea glass piece from Art Alexis. Upload reference photos.">
+<meta property="og:title" content="Custom Art Request · Art Alexis">
+<meta property="og:description" content="Request a custom pet portrait or sea glass piece from Art Alexis. Upload reference photos.">
+<meta property="og:image" content="https://artalexis.com/images/logo-square.jpg">
+<link rel="icon" href="images/favicon.png">
+<link rel="preload" href="fonts/Cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="preview-bar" id="previewBar" hidden>Preview · sample photos &amp; placeholder text — Alexis will replace these</div>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Art Alexis home"><img src="images/mark.jpg" alt="" width="52" height="24"><span>Art Alexis</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="shop.html">Art for Sale</a>
+    <a href="custom.html" aria-current="page">Custom Art Request</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="wrap narrow center">
+    <p class="eyebrow">Custom Art Request</p>
+    <h1>Made just for you</h1>
+    <p class="sub ph">Tell me what you have in mind and add reference photos — your pet, your favorite beach, a color palette. I'll reply with a quote.</p>
+  </div>
+  <div class="branch" aria-hidden="true"></div>
+</section>
+<section class="section custom">
+  <div class="wrap two rev">
+    <div class="pet-imgs">
+      <img src="assets/gal-dog.jpg" alt="Pencil and teal watercolor portrait of a fluffy white dog" loading="lazy">
+      <img src="assets/prod-pet.jpg" alt="Framed golden retriever portrait" loading="lazy">
+    </div>
+    <div>
+      <h2>How it works</h2>
+      <ol class="steps ph">
+        <li>Fill out the form and upload a few clear photos.</li>
+        <li>I email you a quote and, for portraits, a simple sketch to approve.</li>
+        <li>I make it and ship it, framed or unframed.</li>
+      </ol>
+      <p class="fine ph">Turnaround about 2–3 weeks · prices shown are starting prices (placeholder).</p>
+      <p class="fine"><strong>Photo tips:</strong> bright natural light, the face in focus, a few angles. Up to <span data-max-files>8</span> photos.</p>
+    </div>
+  </div>
+
+  <div class="wrap narrow">
+    <div class="notice" id="formNotice" hidden></div>
+    <form class="card form" id="requestForm" data-form-type="custom-art-request" novalidate>
+      <h3>Custom art request</h3>
+      <div class="row">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <div class="row">
+        <label>What would you like?<select name="type" id="typeSelect" required></select></label>
+        <label>Size<select name="size" id="sizeSelect"></select></label>
+      </div>
+      <div class="row">
+        <label>Budget<select name="budget" id="budgetSelect"></select></label>
+        <label>Needed by (optional)<input name="needed_by" type="date"></label>
+      </div>
+      <label>Tell me about it
+        <textarea name="details" rows="5" required placeholder="Your pet's name and personality, colors you love, where it will hang, a gift note…"></textarea>
+      </label>
+      <div class="drop" id="drop">
+        <label class="drop-label">Reference photos
+          <input type="file" name="reference_images" id="files" accept="image/*" multiple>
+        </label>
+        <p class="fine" id="dropHint">Tap to choose photos, or drag them here. Up to <span data-max-files>8</span> images, <span data-max-mb>10</span> MB total.</p>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+      <input type="hidden" name="form_type" value="custom-art-request">
+      <button class="btn" type="submit" id="requestBtn">Send request</button>
+      <p class="fine formmsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img class="foot-branch" src="images/branch.jpg" alt="" aria-hidden="true">
+  <nav class="foot-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="shop.html">Art for Sale</a><a href="custom.html">Custom Art Request</a><a href="contact.html">Contact</a></nav>
+  <p>© <span id="yr"></span> Art Alexis · sea glass &amp; pet art</p>
+  <p class="fine">artalexis.com</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><button aria-label="Close" id="lbClose">×</button><img alt=""></div>
+
+<script src="site-config.js"></script>
+<script src="products.js"></script>
+<script src="gallery.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
