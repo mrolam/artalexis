@@ -53,7 +53,7 @@ h3{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:0 0 .6em;col
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(11,107,102,.3)}
 .btn.ghost{background:#fff;color:var(--teal);box-shadow:inset 0 0 0 1.5px var(--teal)}
 .btn[aria-disabled=true]{background:#dfe9e7;color:#7d9391;box-shadow:none;cursor:default;transform:none}
-.branch{height:90px;background:url(images/branch.jpg) center/contain no-repeat;mix-blend-mode:multiply;max-width:420px;margin:0 auto;opacity:.95}
+.branch{height:90px;background:url(images/branch.jpg?v=2) center/contain no-repeat;mix-blend-mode:multiply;max-width:420px;margin:0 auto;opacity:.95}
 
 /* two-col */
 .two{display:grid;gap:34px;align-items:center}
