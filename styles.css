@@ -7,11 +7,12 @@
   --leaf:#8fcf9a; --drift:#a9794b; --drift-d:#7d5632; --ink:#23403f; --soft:#5d7776;
   --serif:"Cormorant","Cormorant Garamond",Georgia,serif; --sans:"Jost","Helvetica Neue",Arial,sans-serif;
   --r:18px; --shadow:0 10px 30px rgba(11,107,102,.10);
+  --header-h:120px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 16px)}
 h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,8vw,3.8rem);line-height:1.05;margin:.1em 0 .3em;color:var(--teal-d)}
-body{margin:0;background:#fff;color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body{margin:0;padding-top:var(--header-h);background:#fff;color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--teal)}
 h2{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:.1em 0 .4em;color:var(--teal-d)}
@@ -27,9 +28,10 @@ h3{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:0 0 .6em;col
 .section{padding:72px 0}
 .tint{background:linear-gradient(180deg,#fff 0,var(--mist) 90px,var(--mist) calc(100% - 90px),#fff 100%)}
 
-/* preview bar + nav */
+/* preview bar + nav: fixed so iOS Safari cannot slide the hero under the header */
+.site-head{position:fixed;top:0;left:0;right:0;z-index:20;background:#fff;padding-top:env(safe-area-inset-top,0px)}
 .preview-bar{background:var(--seafoam);color:var(--teal-d);font-size:.78rem;text-align:center;padding:6px 12px;letter-spacing:.04em}
-.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:10px 22px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e3efec}
+.nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:10px 22px;background:#fff;border-bottom:1px solid #e3efec}
 .brand{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.7rem;color:var(--teal);text-decoration:none;line-height:1}
 .brand img{height:26px;width:auto;mix-blend-mode:multiply}
 .nav nav{display:flex;gap:22px}
@@ -43,9 +45,8 @@ h3{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:0 0 .6em;col
 .burger[aria-expanded=true] span:last-child{top:21px;transform:rotate(-45deg)}
 
 /* hero */
-.hero{position:relative;text-align:center;padding:0 0 30px;overflow:hidden}
-.hero{padding:48px 0 20px}
-.hero-inner{position:relative;padding:0 22px}
+.hero{position:relative;text-align:center;padding:64px 0 28px;overflow:visible}
+.hero-inner{position:relative;padding:0 22px;margin-top:0}
 .logo{width:min(520px,92%);margin:0 auto;mix-blend-mode:multiply}
 .lede{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,4.4vw,1.8rem);color:var(--teal-d);margin:.2em auto 1.1em;max-width:40ch;line-height:1.25}
 .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
@@ -53,7 +54,7 @@ h3{font-family:var(--serif);font-weight:600;font-size:1.5rem;margin:0 0 .6em;col
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(11,107,102,.3)}
 .btn.ghost{background:#fff;color:var(--teal);box-shadow:inset 0 0 0 1.5px var(--teal)}
 .btn[aria-disabled=true]{background:#dfe9e7;color:#7d9391;box-shadow:none;cursor:default;transform:none}
-.branch{height:90px;background:url(images/branch.jpg?v=5) center/contain no-repeat;mix-blend-mode:multiply;max-width:420px;margin:0 auto;opacity:.95}
+.branch{height:90px;background:url(images/branch.jpg?v=6) center/contain no-repeat;mix-blend-mode:multiply;max-width:420px;margin:0 auto;opacity:.95}
 
 /* two-col */
 .two{display:grid;gap:34px;align-items:center}
@@ -133,7 +134,7 @@ body.show-ph .ph{background:repeating-linear-gradient(45deg,#fff6d6,#fff6d6 8px,
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
 /* ---- multi-page additions ---- */
-.page-hero{padding:56px 0 0;text-align:center}
+.page-hero{padding:64px 0 0;text-align:center}
 .page-hero .branch{margin-top:14px;height:80px}
 .hero .cta{margin-bottom:6px}
 .more{margin-top:30px}.more .btn{margin:4px}

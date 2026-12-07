@@ -6,6 +6,12 @@
 
   if (/[?&]ph\b/.test(location.search)) document.body.classList.add("show-ph");
   var pb = $("#previewBar"); if (pb) pb.hidden = !S.previewBanner;
+  function syncHeaderH() {
+    var head = $(".site-head");
+    if (head) document.documentElement.style.setProperty("--header-h", head.offsetHeight + "px");
+  }
+  syncHeaderH();
+  window.addEventListener("resize", syncHeaderH);
   $("#yr").textContent = new Date().getFullYear();
 
   /* ---------- nav ---------- */
